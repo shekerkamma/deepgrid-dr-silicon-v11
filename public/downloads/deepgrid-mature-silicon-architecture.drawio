@@ -26,7 +26,7 @@
         <mxCell id="fnl_fy31" value="&lt;b&gt;₹1,000 Crore (~$105M) by FY31&lt;/b&gt;&lt;br&gt;Meters ₹480Cr · Motors ₹220Cr · Defence ₹200Cr · Drones ₹100Cr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#F59E0B;fontColor=#F59E0B;fontSize=11;" vertex="1" parent="grp_funnel">
           <mxGeometry x="90" y="225" width="280" height="45" as="geometry" />
         </mxCell>
-        <mxCell id="fnl_live" value="&lt;b&gt;₹2.88 Crore Live Contracted Orders Today&lt;/b&gt;&lt;br&gt;MCEME (Army) ₹1.01Cr · Infinis ₹1.25Cr · Axitech ₹0.62Cr" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#064E3B;strokeColor=#34D399;fontColor=#ECFDF5;fontSize=11;fontStyle=1;" vertex="1" parent="grp_funnel">
+        <mxCell id="fnl_live" value="&lt;b&gt;Orders: none claimed&lt;/b&gt;&lt;br&gt;Pre-silicon: no purchase orders or contracts" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#064E3B;strokeColor=#34D399;fontColor=#ECFDF5;fontSize=11;fontStyle=1;" vertex="1" parent="grp_funnel">
           <mxGeometry x="110" y="280" width="240" height="45" as="geometry" />
         </mxCell>
 
@@ -88,7 +88,7 @@
         <mxCell id="moat_ladder" value="&lt;b&gt;The 4 Sequential Statutory Filters:&lt;/b&gt;&lt;br&gt;1. &lt;font color='#38BDF8'&gt;DAP-2020 Buy(Indian-IDDM):&lt;/font&gt; Indian-designed parts beat imports before price is evaluated.&lt;br&gt;2. &lt;font color='#10B981'&gt;Positive Indigenisation Lists (PIL-1..5):&lt;/font&gt; Foreign vendor disqualified on milestone date.&lt;br&gt;3. &lt;font color='#F59E0B'&gt;SRIJAN Portal:&lt;/font&gt; 37,696 imported defence items published directly by DPSUs.&lt;br&gt;4. &lt;font color='#A855F7'&gt;Make-II Procedure:&lt;/font&gt; Industry-funded development earns guaranteed procurement order." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#334155;fontColor=#F8FAFC;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="grp_moats">
           <mxGeometry x="20" y="110" width="470" height="95" as="geometry" />
         </mxCell>
-        <mxCell id="box_anchors" value="&lt;b&gt;Named Anchor Customers (September 2026):&lt;/b&gt;&lt;br&gt;• Chip 1: Airgap Technology (EV motors) · Chip 2: Ripple Metering (LoRaWAN meters)&lt;br&gt;• Chip 4: Indian Army MCEME (₹1.01 Cr contracted) · Chip 8: BEL (17&quot; Cockpit Display)&lt;br&gt;• Chip 10: Chakravayu CPDL (Tactical Drones) · Chip 6: SCL MIL-883 Pathfinder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#10B981;fontColor=#A7F3D0;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="grp_moats">
+        <mxCell id="box_anchors" value="&lt;b&gt;Target customers (whitepaper v3, Sep 2026; not orders):&lt;/b&gt;&lt;br&gt;• Chip 1: Airgap Technology (EV motors) · Chip 2: Ripple Metering (LoRaWAN meters)&lt;br&gt;• Chip 4: defence flight control (no contract claimed) · Chip 8: BEL (17&quot; Cockpit Display)&lt;br&gt;• Chip 10: Chakravayu CPDL (Tactical Drones) · Chip 6: SCL MIL-883 Pathfinder" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#10B981;fontColor=#A7F3D0;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="grp_moats">
           <mxGeometry x="20" y="215" width="470" height="60" as="geometry" />
         </mxCell>
 
