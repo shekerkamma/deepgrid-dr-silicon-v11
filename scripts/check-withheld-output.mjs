@@ -1,8 +1,9 @@
 // The three withheld claims (app/claims.ts `withheld`) may appear in the shipped site only inside that register,
 // which states each one and why it is excluded. Anywhere else (a document note, an Ask fact, a corpus chunk) a
 // figure is repeated, so the build fails. Scans the packaged output, so a source the other checks never read
-// (JSON corpora, generated data) is covered too. Downloadable source PDFs and data files are documents, not site
-// copy, and are skipped; the Markdown reading editions in downloads/ are rendered by /resources/read and are scanned.
+// (JSON corpora, generated data) is covered too. Every text file under downloads/ is scanned as well: the Markdown
+// reading editions, graph.json (offered on /ask) and the editable .drawio diagrams are all public URLs. Only binary
+// files (PDFs, images) are skipped.
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -14,9 +15,9 @@ const hits = [];
   for (const e of fs.readdirSync(dir, {withFileTypes: true})) {
     const f = path.join(dir, e.name);
     if (e.isDirectory()) { if (e.name !== 'media') walk(f); continue; }
-    // Under downloads/ only the Markdown reading editions are site copy: /resources/read renders them as pages.
+    // Under downloads/ every text format counts: a file nobody links to is still served at its URL.
     const inDownloads = path.relative(out, f).split(path.sep).includes('downloads');
-    if (inDownloads ? !e.name.endsWith('.md') : !/\.(html|js|json|rsc|txt|csv)$/.test(e.name)) continue;
+    if (!(inDownloads ? /\.(md|json|drawio|html|svg|xml|txt|csv)$/ : /\.(html|js|json|rsc|txt|csv)$/).test(e.name)) continue;
     for (const {context} of findWithheld(stripRegister(fs.readFileSync(f, 'utf8')))) hits.push(`${path.relative(out, f)}: …${context}…`);
   }
 })(out);

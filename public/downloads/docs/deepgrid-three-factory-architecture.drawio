@@ -111,7 +111,7 @@
           <mxGeometry x="460" y="105" width="400" height="50" as="geometry"/>
         </mxCell>
 
-        <mxCell id="pack_customer" value="Live Sovereign Indian Procurement&#xa;(Indian Army MCEME ₹1.01 Cr, BEL, ideaForge)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;fontStyle=1;fontSize=10;" vertex="1" parent="zone_packaging">
+        <mxCell id="pack_customer" value="Target Indian defence buyers&#xa;(BEL, ideaForge; no orders claimed)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;fontStyle=1;fontSize=10;" vertex="1" parent="zone_packaging">
           <mxGeometry x="890" y="105" width="400" height="50" as="geometry"/>
         </mxCell>
 
